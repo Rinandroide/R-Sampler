@@ -29,8 +29,46 @@
 > ### ⚡ A complete studio workstation in just **~30 MB**
 > Forget bloated multi-gigabyte DAWs that bog down your machine. **R-Sampler** packs a 64-bit precision audio engine, 4-stem AI separation, a 16-pad MPC-style sampler, step sequencer, multi-track arranger, polyphonic granular synth, full mixing console, and live performance FX into **just ~30 MB of disk space** (with lightweight ~10–14 MB installers). Instant launch, zero bloat, pure studio responsiveness.
 
-<!-- Uncomment the line below once you upload a screenshot -->
-<!-- <p align="center"><img src="preview-arranger.png" alt="R-Sampler Interface" width="100%" /></p> -->
+<p align="center">
+  <img src="screenshots/rsampler_sc1.png" alt="R-Sampler Arranger" width="680" />
+</p>
+
+<details>
+<summary><strong>📸 View All Screenshots (6 More Views — click any image to zoom)</strong></summary>
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc2.png" alt="AI Stem Slicer" width="260" /><br />
+      <sub><strong>AI Stem Slicer</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc3.png" alt="16-Pad Sampler" width="260" /><br />
+      <sub><strong>16-Pad Sampler</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc4.png" alt="Step Sequencer Pro" width="260" /><br />
+      <sub><strong>Step Sequencer Pro</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc5.png" alt="Granular Synth" width="260" /><br />
+      <sub><strong>Granular Synth</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc6.png" alt="Mixer Console" width="260" /><br />
+      <sub><strong>Mixer Console</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc7.png" alt="Live Performance Deck" width="260" /><br />
+      <sub><strong>Live Performance Deck</strong></sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
