@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="logo.png" alt="R-Sampler Logo" width="150" />
+  <img src="custom_logo.png" alt="R-Sampler Logo" width="150" />
 
   <h1>R-SAMPLER</h1>
   <p><strong>Precision Stem Separation, Sampling &amp; Beatmaking Workstation</strong></p>
