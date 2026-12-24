@@ -107,5 +107,59 @@ Because **R-Sampler** is distributed independently outside official app stores, 
 1. Download the `.dmg` for your Mac (**M-Series** or **Intel**) and open it.
 2. Drag **R-Sampler.app** into your **Applications** folder.
 3. If macOS displays an unverified developer warning (or *"app is damaged"*) on first launch, open **Terminal** and run once:
-   ```bash
-   xattr -cr /Applications/R-Sampler.app
+<pre><code>xattr -cr /Applications/R-Sampler.app</code></pre>
+4. Launch **R-Sampler** normally from Applications.
+
+</details>
+
+<details>
+<summary><strong>Linux (Ubuntu / Debian / Fedora)</strong></summary>
+
+- **Ubuntu / Debian / Linux Mint**:
+<pre><code>sudo apt install ./R-Sampler_2.0.0_amd64.deb</code></pre>
+- **Fedora / RHEL / openSUSE**:
+<pre><code>sudo dnf install ./R-Sampler-2.0.0-1.x86_64.rpm</code></pre>
+
+</details>
+
+---
+
+## ⌨ Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Space` | Global Play / Stop |
+| `Tab` | Toggle Workspace Sidebar |
+| `Shift + Tab` | Toggle Clip Detail & Track FX Rack |
+| `Ctrl / Cmd + Z` · `Shift + Z` | Undo / Redo |
+| `S` | Split Clip at Playhead |
+| `R` | Reverse Selected Clip(s) |
+| `Ctrl / Cmd + J` | Consolidate Selected Clips to 24-bit WAV |
+| `Ctrl / Cmd + D` / `Alt + Drag` | Duplicate / Clone Clip |
+| `Ctrl / Cmd + L` | Loop Selection |
+| `Z` / `Shift + Z` | Zoom to Selection / Zoom Back |
+| `Ctrl / Cmd + Scroll` | Cursor-Anchored Horizontal Zoom |
+| `Shift + Scroll` | Horizontal Timeline Pan |
+| `1–4 / Q–R / A–F / Z–V` | Trigger 16 Sampler Pads |
+
+---
+
+## 💻 System Requirements
+
+- **Disk Space**: ~30 MB for R-Sampler *(+ ~209 MB optional one-time download for the local AI stem separation model)*.
+- **Windows**: Windows 10 or Windows 11 (64-bit).
+- **macOS**: macOS 13.4 (Ventura) or later — Apple Silicon (M1–M4) or Intel.
+- **Linux**: Ubuntu 24.04+, Debian 13+, Linux Mint 22+, Fedora 40+, or equivalent (64-bit).
+- **Audio & MIDI**: works with any built-in audio output, external audio interface, or USB MIDI controller.
+
+---
+
+## 💬 Feedback & Bug Reports
+
+Found a bug or have a feature request? Please open a ticket in the [**Issues**](https://github.com/Rinandroide/R-Sampler/issues) tab.
+
+---
+
+<div align="center">
+  <sub>Created by <strong>Rino Petrozziello</strong> · &copy; 2026 All Rights Reserved</sub>
+</div>
