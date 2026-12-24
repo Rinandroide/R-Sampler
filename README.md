@@ -30,7 +30,7 @@
 > Forget bloated multi-gigabyte DAWs that bog down your machine. **R-Sampler** packs a 64-bit precision audio engine, 4-stem AI separation, a 16-pad MPC-style sampler, step sequencer, multi-track arranger, polyphonic granular synth, full mixing console, and live performance FX into **just ~30 MB of disk space** (with lightweight ~10–14 MB installers). Instant launch, zero bloat, pure studio responsiveness.
 
 <p align="center">
-  <img src="screenshots/rsampler_sc1.png" alt="R-Sampler Arranger" width="680" />
+  <img src="screenshots/rsampler_sc1.png" alt="AI Stem Separator" width="680" />
 </p>
 
 <details>
@@ -40,22 +40,22 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/rsampler_sc2.png" alt="AI Stem Slicer" width="260" /><br />
-      <sub><strong>AI Stem Slicer</strong></sub>
+      <img src="screenshots/rsampler_sc2.png" alt="Arranger" width="260" /><br />
+      <sub><strong>Arranger</strong></sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/rsampler_sc3.png" alt="16-Pad Sampler" width="260" /><br />
+      <img src="screenshots/rsampler_sc3.png" alt="Granular Synth" width="260" /><br />
+      <sub><strong>Granular Synth</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/rsampler_sc4.png" alt="16-Pad Sampler" width="260" /><br />
       <sub><strong>16-Pad Sampler</strong></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/rsampler_sc4.png" alt="Step Sequencer Pro" width="260" /><br />
-      <sub><strong>Step Sequencer Pro</strong></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/rsampler_sc5.png" alt="Granular Synth" width="260" /><br />
-      <sub><strong>Granular Synth</strong></sub>
+      <img src="screenshots/rsampler_sc5.png" alt="Step sequencer" width="260" /><br />
+      <sub><strong>Step sequencer</strong></sub>
     </td>
     <td align="center" width="33%">
       <img src="screenshots/rsampler_sc6.png" alt="Mixer Console" width="260" /><br />
