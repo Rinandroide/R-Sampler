@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <a href="#-download"><strong>Download v2.0.0</strong></a> ·
+    <a href="#-download"><strong>Download v2.0.2</strong></a> ·
     <a href="#-key-features">Features</a> ·
     <a href="#-quick-installation">Installation</a> ·
     <a href="#-keyboard-shortcuts">Shortcuts</a> ·
@@ -78,11 +78,11 @@ Choose the installer for your operating system (**R-Sampler v2.0.0**):
 
 | Operating System | Architecture / Distribution | Direct Download | Installer Size |
 | :--- | :--- | :--- | :---: |
-| **Windows** | Windows 10 / 11 (64-bit) | [**Download `.exe`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.1/R-Sampler_2.0.1_x64-setup.exe) | ~9.6 MB |
-| **macOS** | Apple Silicon (M1 / M2 / M3 / M4) | [**Download `.dmg` (M-Series)**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.1/R-Sampler_2.0.1_aarch64.dmg) | ~13.7 MB |
-| **macOS** | Intel Mac (macOS 13.4+) | [**Download `.dmg` (Intel)**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.1/R-Sampler_2.0.1_x64.dmg) | ~14.3 MB |
-| **Linux** | Ubuntu / Debian / Linux Mint / Pop!_OS | [**Download `.deb`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.1/R-Sampler_2.0.1_amd64.deb) | ~13.0 MB |
-| **Linux** | Fedora / openSUSE / RHEL | [**Download `.rpm`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.1/R-Sampler-2.0.1-1.x86_64.rpm) | ~13.0 MB |
+| **Windows** | Windows 10 / 11 (64-bit) | [**Download `.exe`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.2/R-Sampler_2.0.2_x64-setup.exe) | ~9.6 MB |
+| **macOS** | Apple Silicon (M1 / M2 / M3 / M4) | [**Download `.dmg` (M-Series)**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.2/R-Sampler_2.0.2_aarch64.dmg) | ~13.7 MB |
+| **macOS** | Intel Mac (macOS 13.4+) | [**Download `.dmg` (Intel)**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.2/R-Sampler_2.0.2_x64.dmg) | ~14.3 MB |
+| **Linux** | Ubuntu / Debian / Linux Mint / Pop!_OS | [**Download `.deb`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.2/R-Sampler_2.0.2_amd64.deb) | ~13.0 MB |
+| **Linux** | Fedora / openSUSE / RHEL | [**Download `.rpm`**](https://github.com/Rinandroide/R-Sampler/releases/download/v2.0.2/R-Sampler-2.0.2-1.x86_64.rpm) | ~13.0 MB |
 
 👉 *Browse all versions and release notes on the [**Releases**](https://github.com/Rinandroide/R-Sampler/releases) page.*
 
